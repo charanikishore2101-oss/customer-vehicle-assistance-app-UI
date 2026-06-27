@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicle Assistance - Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="booking">
+  <main class="app-shell page-shell" aria-label="Booking screen">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Service activity</p>
+        <h1>Booking</h1>
+      </div>
+      <button class="icon-button" type="button" data-action="notifications" aria-label="View notifications">
+        <span data-icon="bell"></span>
+        <span class="status-dot"></span>
+      </button>
+    </header>
+
+    <section class="search-section" aria-label="Booking search">
+      <label class="search-bar">
+        <span data-icon="search"></span>
+        <input id="bookingSearch" type="search" placeholder="Search bookings" autocomplete="off" />
+      </label>
+    </section>
+
+    <section class="content-section" aria-labelledby="activeBookingTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Live requests</span>
+          <h2 id="activeBookingTitle">Active Bookings</h2>
+        </div>
+      </div>
+      <div class="filter-row" id="bookingFilters" aria-label="Booking status filters"></div>
+      <div class="stack-list" id="activeBookings"></div>
+    </section>
+
+    <section class="content-section" aria-labelledby="bookingHistoryTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Past services</span>
+          <h2 id="bookingHistoryTitle">Booking History</h2>
+        </div>
+      </div>
+      <div class="stack-list" id="bookingHistory"></div>
+    </section>
+  </main>
+  <nav class="bottom-nav" id="bottomNav" aria-label="Primary navigation"></nav>
+  <script src="script.js"></script>
+</body>
+</html>

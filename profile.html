@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicle Assistance - Profile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="profile">
+  <main class="app-shell page-shell" aria-label="Profile screen">
+    <header class="profile-hero">
+      <img src="images/profile-suresh.svg" alt="Suresh profile picture" />
+      <div class="profile-copy">
+        <p class="eyebrow">My Profile</p>
+        <h1>Suresh</h1>
+        <p><span data-icon="map"></span> Secunderabad</p>
+      </div>
+      <button class="icon-button" type="button" data-action="edit-profile" aria-label="Edit profile">
+        <span data-icon="edit"></span>
+      </button>
+    </header>
+
+    <section class="content-section first-section" aria-labelledby="personalInfoTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Profile details</span>
+          <h2 id="personalInfoTitle">Personal Information</h2>
+        </div>
+      </div>
+      <div class="info-list" id="personalInfo"></div>
+    </section>
+
+    <section class="content-section" aria-labelledby="savedGaragesTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Favorites</span>
+          <h2 id="savedGaragesTitle">Saved Garages</h2>
+        </div>
+      </div>
+      <div class="horizontal-list compact-horizontal" id="savedGarages"></div>
+    </section>
+
+    <section class="content-section" aria-labelledby="vehicleManagementTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Vehicles</span>
+          <h2 id="vehicleManagementTitle">Vehicle Management</h2>
+        </div>
+      </div>
+      <div class="stack-list" id="vehicleList"></div>
+      <button class="outline-button standalone-action" type="button" data-action="add-vehicle">Add Vehicle</button>
+    </section>
+
+    <section class="content-section" aria-labelledby="accountTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Settings</span>
+          <h2 id="accountTitle">Account</h2>
+        </div>
+      </div>
+      <div class="account-list" id="accountList"></div>
+      <button class="logout-button" type="button" data-action="logout">Logout</button>
+    </section>
+  </main>
+  <nav class="bottom-nav" id="bottomNav" aria-label="Primary navigation"></nav>
+  <script src="script.js"></script>
+</body>
+</html>

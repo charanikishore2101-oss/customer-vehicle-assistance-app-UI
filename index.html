@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicle Assistance - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <main class="app-shell" aria-label="Customer home screen">
+    <header class="home-header">
+      <div class="user-copy">
+        <p class="eyebrow">Good Afternoon</p>
+        <h1>Suresh</h1>
+        <button class="location-pill" type="button" data-action="change-location" aria-label="Change current location">
+          <span data-icon="map"></span>
+          Secunderabad
+        </button>
+      </div>
+      <div class="header-actions" aria-label="User actions">
+        <button class="icon-button" type="button" data-action="notifications" aria-label="View notifications">
+          <span data-icon="bell"></span>
+          <span class="status-dot"></span>
+        </button>
+        <a class="profile-button" href="profile.html" aria-label="Open profile">
+          <img src="images/profile-suresh.svg" alt="Suresh profile" />
+        </a>
+      </div>
+    </header>
+
+    <section class="search-section" aria-label="Search">
+      <label class="search-bar">
+        <span data-icon="search"></span>
+        <input id="homeSearch" type="search" placeholder="Search services or garages" autocomplete="off" />
+      </label>
+    </section>
+
+    <section class="sos-card" aria-labelledby="sosTitle">
+      <div>
+        <span class="section-kicker">Emergency assistance</span>
+        <h2 id="sosTitle">Need immediate help?</h2>
+        <p>Request a nearby verified mechanic within your 3 km service radius.</p>
+      </div>
+      <button class="primary-button" type="button" data-action="request-mechanic">Request Mechanic Now</button>
+    </section>
+
+    <section class="content-section" aria-labelledby="popularTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Fast help</span>
+          <h2 id="popularTitle">Popular Services</h2>
+        </div>
+      </div>
+      <div class="horizontal-list" id="popularServices" aria-label="Popular services"></div>
+    </section>
+
+    <section class="content-section" aria-labelledby="nearbyServicesTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Within 3 km</span>
+          <h2 id="nearbyServicesTitle">Nearby Services</h2>
+        </div>
+        <button class="text-button" type="button" data-action="view-all-services">See All</button>
+      </div>
+      <div class="stack-list" id="nearbyServices" aria-label="Nearby services offered by garages"></div>
+    </section>
+
+    <section class="content-section garages-section" aria-labelledby="garagesTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Trusted vendors</span>
+          <h2 id="garagesTitle">Nearby Garages</h2>
+        </div>
+        <button class="text-button" type="button" data-action="view-all-garages">See All</button>
+      </div>
+      <div class="stack-list" id="nearbyGarages" aria-label="Nearby garages"></div>
+    </section>
+  </main>
+  <nav class="bottom-nav" id="bottomNav" aria-label="Primary navigation"></nav>
+  <script src="script.js"></script>
+</body>
+</html>

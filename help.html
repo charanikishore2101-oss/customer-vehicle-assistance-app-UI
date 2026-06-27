@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicle Assistance - Help</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="help">
+  <main class="app-shell page-shell" aria-label="Help and support screen">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Support center</p>
+        <h1>Help & Support</h1>
+      </div>
+    </header>
+
+    <section class="sos-card compact-sos" aria-labelledby="emergencyTitle">
+      <div>
+        <span class="section-kicker">Emergency contact</span>
+        <h2 id="emergencyTitle">Get help quickly</h2>
+      </div>
+      <div class="button-stack">
+        <button class="primary-button" type="button" data-action="call-roadside">Call Roadside Assistance</button>
+        <button class="primary-button" type="button" data-action="chat-mechanic">Chat With Mechanic</button>
+        <button class="primary-button" type="button" data-action="share-location">Share Live Location</button>
+      </div>
+    </section>
+
+    <section class="content-section" aria-labelledby="commonIssuesTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Quick guidance</span>
+          <h2 id="commonIssuesTitle">Common Issues</h2>
+        </div>
+      </div>
+      <div class="issue-grid" id="commonIssues"></div>
+    </section>
+
+    <section class="content-section" aria-labelledby="faqTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Answers</span>
+          <h2 id="faqTitle">FAQ</h2>
+        </div>
+      </div>
+      <div class="accordion" id="faqList"></div>
+    </section>
+
+    <section class="content-section" aria-labelledby="contactSupportTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Contact support</span>
+          <h2 id="contactSupportTitle">Tell us what happened</h2>
+        </div>
+      </div>
+      <form class="support-form" id="supportForm">
+        <textarea id="supportMessage" placeholder="Describe your issue here..." rows="5"></textarea>
+        <div class="dual-actions">
+          <button class="outline-button" type="button" data-action="attach-image">Attach Image</button>
+          <button class="quick-button" type="submit">Send Message</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <nav class="bottom-nav" id="bottomNav" aria-label="Primary navigation"></nav>
+  <script src="script.js"></script>
+</body>
+</html>
